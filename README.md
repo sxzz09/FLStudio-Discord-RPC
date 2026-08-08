@@ -24,6 +24,7 @@ A lightweight, portable, and Open Source Discord Rich Presence for FL Studio.
 * **Portable & Lightweight:** No setup required. Drag & drop into your FL Studio folder (~10 MB RAM).
 * **On-Demand:** Runs only when FL Studio is open and terminates instantly when you close it.
 * **100% Transparent:** Open source Python code with zero residual background processes.
+* **Works with any version of FL Studio**
 
 ---
 
