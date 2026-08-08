@@ -34,7 +34,7 @@ A lightweight, portable, and Open Source Discord Rich Presence for FL Studio.
 
 ---
 
-## 📥 How to Use
+## Install
 
 1. Download the latest `.zip` from **[Releases](../../releases)**.
 2. Extract all contents into your FL Studio root directory:
